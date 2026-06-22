@@ -16,6 +16,12 @@ body {
   display: flex;
   gap: 20px;
 }
+.btns >*{
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
 button {
   padding: 8px 15px;
   font-size:15px;
@@ -24,12 +30,23 @@ button {
   color: white;
   border-radius: 10px;
 }
+a{
+  text-decoration: none;
+  color:black;
+}
+#back{
+  position: absolute;
+  top: 10px;
+  right: 20px;
+}
 .container {
   height: 500px;
   width: 80%;
   border: 2px solid black;
+  background-color: #995DB5;
   border-radius: 15px;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }

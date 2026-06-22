@@ -4,19 +4,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flexy</title>
+    <title>justify content</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+<button id="back"><a style="color: white;" href="/index.html">Back</a></button>
+
     <div class="btns">
-        <button onclick="get_val(this)">start</button>
-        <button onclick="get_val(this)">space-around</button>
-        <button onclick="get_val(this)">space-between</button>
-        <button onclick="get_val(this)">space-evenly</button>
-        <button onclick="get_val(this)">end</button>
+        <div class="fdirection">
+            <h2>flex direction</h2>
+            <button onclick="get_val(this)">row</button>
+            <button onclick="get_val(this)">column</button>
+        </div>
+
+
+        <div class="jcontent">
+            <h2>Justify Content</h2>
+            <button onclick="get_val(this)">start</button>
+            <button onclick="get_val(this)">space-around</button>
+            <button onclick="get_val(this)">space-between</button>
+            <button onclick="get_val(this)">center</button>
+            <button onclick="get_val(this)">space-evenly</button>
+            <button onclick="get_val(this)">end</button>
+        </div>
+
     </div>
+
+
+
     <div class="container">
+
         <div class="box" id="box1">1</div>
         <div class="box" id="box2">2</div>
         <div class="box" id="box3">3</div>
@@ -27,8 +45,11 @@
     function get_val(btn) {
         // let btn = document.getElementsByTagName("button");
         console.log(btn.innerText);
-        container.style.justifyContent=`${btn.innerText}`;
+        container.style.justifyContent = `${btn.innerText}`;
+        container.style.flexDirection = `${btn.innerText}`;
+        // container.style.alignItems = `${btn.innerText}`;
     }
 
 </script>
+
 </html>
